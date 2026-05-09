@@ -7,7 +7,7 @@ import { useState } from 'react'
 // Async function to fetch products with proper error handling
 const fetchAllProducts = async () => {
   try {
-    const response = await axios.get('https://dummyjson.com/products', {
+    const response = await axios.get('https://api-create-nine.vercel.app/products', {
       timeout: 10000, // 10 second timeout
     })
     
